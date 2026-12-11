@@ -2,7 +2,7 @@
 
 Product War Room is a public multi-agent product strategy demo. It retrieves representative customer evidence, runs four specialist AI roles, calculates comparable feature scores through a deterministic tool, audits weak assumptions, and asks a human to approve the final decision.
 
-Live demo: Add the `product-war-room URL` after deployment.
+Live demo: https://war-room-manager.streamlit.app/
 
 ## Architecture
 
@@ -40,3 +40,4 @@ Run the app:
 ## Privacy
 
 Use synthetic or non-confidential feedback. The selected Gemini free tier may use submitted content to improve Google's products.
+![Desktop screenshot of a dark Product War Room results interface labeled 4 Agent stages, 6 Valid citations, and 100 percent Grounding score. The top navigation is Evidence Scout, Product Strategist, Devil's Advocate, and Product Lead. The Devil's Advocate section presents Claims that Survive Scrutiny and Claims to Reject or Qualify, including contradictory feedback about calendar automation, reminder frequency, and time horizons. A strongest counterargument warns that an optional auto-planning and manual-control toggle would mask rather than solve underlying architectural problems. The interface sits in a wide desktop window on a dark navy background and conveys a technical, analytical tone.](result.png)
