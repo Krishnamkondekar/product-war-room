@@ -2,7 +2,6 @@
 
 Product War Room is a public multi-agent product strategy demo. It retrieves representative customer evidence, runs four specialist AI roles, calculates comparable feature scores through a deterministic tool, audits weak assumptions, and asks a human to approve the final decision.
 
-<<<<<<< HEAD
 Live demo: https://war-room-manager.streamlit.app/
 =======
 Live demo: `https://war-room-manager.streamlit.app/` 
