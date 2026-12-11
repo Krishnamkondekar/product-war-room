@@ -6,7 +6,6 @@ Product War Room is a public multi-agent product strategy demo. It retrieves rep
 Live demo: https://war-room-manager.streamlit.app/
 =======
 Live demo: `https://war-room-manager.streamlit.app/` 
->>>>>>> 26eae4c3270a0e9399f7b239376588f131419052
 
 ## Architecture
 
